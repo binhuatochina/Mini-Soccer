@@ -5,7 +5,7 @@ Zero‑dependency top‑down 2D two‑player soccer browser game.
 > All graphics rendered by Canvas2D, sound effects synthesized via WebAudio.
 > **Just double‑click `index.html` to play.**
 
-[![Demo](https://your‑github‑pages‑url)](https://your‑github‑pages‑url)
+`![Screenshot](./screenshot.png)`
 > Replace link with your GitHub Pages preview address.
 
 ## Features
